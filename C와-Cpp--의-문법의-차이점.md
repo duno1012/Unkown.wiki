@@ -26,7 +26,7 @@ int main() {
 }
 </code></pre>
 <hr>
-<h2>🔹 <strong>2. <code inline="">cout</code> / <code inline="">cin</code> vs <code inline="">printf</code> / <code inline="">scanf</code></strong></h2>
+<h2>🔹 <strong>2. 입력과 출력</strong></h2>
 <p>C++에서는 <code inline="">cout</code>과 <code inline="">cin</code>을 사용하여 입력과 출력을 처리할 수 있어.</p>
 C에서의 표준 출력
 <stdio.h> printf
