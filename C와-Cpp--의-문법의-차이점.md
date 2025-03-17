@@ -167,9 +167,7 @@ C에서 오버로딩을 흉내내는 방법
 C에서는 함수 오버로딩이 불가능하지만, 매크로, void* 포인터, 함수 포인터, _Generic(C11) 등을 사용해 흉내낼 수 있음.
 
 1. 매크로(#define) 활용
-c
-복사
-편집
+<pre><code class="language-cpp">
 #include <stdio.h>
 
 #define PRINT_INT(x) printf("정수: %d\n", x)
@@ -180,6 +178,8 @@ int main() {
     PRINT_DOUBLE(3.14);
     return 0;
 }
+</code></pre>
+
 📌 단점: 타입을 직접 지정해야 하고, 디버깅이 어려움.
 
 2. void*와 enum 활용
