@@ -183,9 +183,7 @@ int main() {
 📌 단점: 타입을 직접 지정해야 하고, 디버깅이 어려움.
 
 2. void*와 enum 활용
-c
-복사
-편집
+<pre><code class="language-cpp">
 #include <stdio.h>
 
 typedef enum { INT, DOUBLE } Type;
@@ -206,6 +204,8 @@ int main() {
     print(&b, DOUBLE);
     return 0;
 }
+</code></pre>
+
 📌 단점:
 
 타입을 수동으로 지정해야 함.
@@ -213,9 +213,7 @@ int main() {
 3. C11의 _Generic 활용 (가장 C++스러운 방법)
 C11에서는 _Generic을 사용해 함수 오버로딩을 흉내낼 수 있음.
 
-c
-복사
-편집
+<pre><code class="language-cpp">
 #include <stdio.h>
 
 #define print(x) _Generic((x), \
@@ -236,6 +234,8 @@ int main() {
     print(3.14);
     return 0;
 }
+</code></pre>
+
 ✔ _Generic을 이용하면 C에서도 타입에 따라 적절한 함수가 자동으로 호출됨.
 ✔ 하지만 C11 이상에서만 사용 가능하며, string 등 사용자 정의 타입 지원이 어려움.
 
