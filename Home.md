@@ -2,7 +2,7 @@
 조장 : [주민진](https://github.com/duno1012) 
 
 
-조원: 최운형, 권나은
+조원: 최운형, [권나은]( https://github.com/naeun09)
 
 ***
 [1주차 과제 C와 C++ 문법의 차이점](https://github.com/duno1012/Unkown/wiki/C%EC%99%80-Cpp--%EC%9D%98-%EB%AC%B8%EB%B2%95%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
