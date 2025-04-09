@@ -104,8 +104,7 @@ null 값 | nullptr을 가질 수 있음 | nullptr을 가질 수 없음
 <p><strong>참조</strong>는 객체를 직접 다루는 방식으로, 코드가 간결하고 안전하다. 참조는 함수 매개변수나 객체의 값을 안전하게 전달하는 데 유리하다.</p>
 </li>
 </ul></body></html><!--EndFragment-->
-</body>
-</html>
+
 ```cpp
 Point p1(10, 20);    // 객체 생성
 Point* ptr = &p1;    // 포인터로 객체 주소 저장
