@@ -2,7 +2,7 @@
 조장 : [주민진](https://github.com/duno1012) 
 
 
-조원: [최운형](https://github.com/wh4942), [권나은]( https://github.com/naeun09)
+조원: [최운형](https://github.com/wh4942), [권나은](https://github.com/naeun09)
 
 ***
 #  과제 내용
@@ -12,6 +12,6 @@
 
 [3주차 메모리 그림](https://github.com/duno1012/Unkown/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B7%B8%EB%A6%BC)
 
-[4주차 복사 생성자, 복사 대입 생성자, 얕은 복사, 깊은 복사 총정리]()
+[4주차 복사 생성자, 복사 대입 생성자, 얕은 복사, 깊은 복사 총정리](https://github.com/duno1012/Unkown/wiki/4.-%EB%B3%B5%EC%82%AC-%EC%83%9D%EC%84%B1%EC%9E%90-,-%EB%B3%B5%EC%82%AC-%EB%8C%80%EC%9E%85%EC%97%B0%EC%82%B0%EC%9E%90,-%EC%96%95%EC%9D%80-%EB%B3%B5%EC%82%AC,-%EA%B9%8A%EC%9D%80-%EB%B3%B5%EC%82%AC-%EC%A0%95%EB%A6%AC)
 
 ## plus 추가로 알아본 것들
